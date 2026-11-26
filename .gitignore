@@ -1,0 +1,19 @@
+# Sanal ortamlar
+venv/
+.venv/
+env/
+
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editör ve işletim sistemi artıkları
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Teslim paketleri ve kullanılmayan denemeler
+*.zip
+.streamlit/
